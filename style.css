@@ -34,7 +34,7 @@ h1{
     font-size: 70px;
     font-family: ink free;
 }
-input{
+.input_container{
     width: 280px;
     padding: 14px 18px;
     
@@ -56,9 +56,15 @@ input{
         0 0 10px rgba(255,255,255,0.05);
 
     transition: 0.3s ease;
+
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    align-items: center;
+
 }
 
-input:focus{
+.input_container:focus{
     border: 1px solid rgba(255,255,255,0.6);
 
     background: rgba(255,255,255,0.12);
@@ -67,7 +73,7 @@ input:focus{
         0 0 15px rgba(255,255,255,0.2),
         inset 0 2px 6px rgba(0,0,0,0.4);
 }
-input:hover{
+.input_container:hover{
      border: 1px solid rgba(255,255,255,0.6);
 
     background: rgba(255,255,255,0.12);
@@ -78,33 +84,59 @@ input:hover{
 
 }
 
+i{
+    color: #8d8d8d;
+    background: #000;
+    padding: 10px;
+    border-radius: 10px 10px 10px 20px ;
+}
+i:hover{
+    background: #9d9d9d;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px 10px 10px 20px;
+    transition: 1ms;
+    box-shadow: inset 5px 5px 20px 10px #323232 ;
+}
+input{
+    background:none;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 10px;
+}
+
 input::placeholder{
      color: rgba(255,255,255,0.6);
 }
 
 .movie_card{
-    background: rgb(82, 82, 82);
+    background: rgb(27, 27, 27);
     border-radius: 12px;
     border: 1px solid rgba(255,255,255,0.25);
-    width: 30%;
+    width: 280px;
     display: flex;
     align-items: center;
     flex-direction: column;
     gap: 15px;
+    margin-top: 30px;
 }
 h2{
     margin-top: 10px;
-    font-size: 50px;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
 }
 span{
     font-size: 20px;
     margin-bottom: -10px;
+    color: rgb(255, 255, 255);
+
 }
 
 .poster{
     padding: 10px;
-    width: 100%;
-    height: 300px;
+    width: 250px;
+    height: 350px;
 }
 .poster img{
     top: 0;

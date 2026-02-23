@@ -10,8 +10,7 @@ body{
     justify-content: center;
     background: #000;
 }
-
-img{
+.background{
     position: fixed;
     top: 0;
     left: 0;
@@ -81,4 +80,39 @@ input:hover{
 
 input::placeholder{
      color: rgba(255,255,255,0.6);
+}
+
+.movie_card{
+    background: rgb(82, 82, 82);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.25);
+    width: 30%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+h2{
+    margin-top: 10px;
+    font-size: 50px;
+}
+span{
+    font-size: 20px;
+    margin-bottom: -10px;
+}
+
+.poster{
+    padding: 10px;
+    width: 100%;
+    height: 300px;
+}
+.poster img{
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.7;
+    border-radius: 10px;
 }
